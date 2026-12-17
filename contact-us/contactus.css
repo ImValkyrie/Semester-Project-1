@@ -298,6 +298,12 @@ body {
     gap: 0.7rem;
 }
 
+.contact-us-card form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 0.3rem;
+}
+
 /* Base styles for all inputs and select */
 .contact-us-card input[type="text"],
 .contact-us-card input[type="email"],
@@ -357,25 +363,21 @@ body {
 
 
 /* Checkbox row */
-#newsletter {
-    margin-top: 0.9rem;
-    margin-right: 0.4rem;
+.newsletter-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
 }
 
-label[for="newsletter"] {
+.newsletter-option label {
     font-size: 0.9rem;
-    display: inline block;
-
+    text-align: left;
 }
 
-
-#newsletter {
-    vertical-align: middle;
-    transform: translateY(-4px); 
-}
-
-label[for="newsletter"] {
-    vertical-align: middle;
+.newsletter-option input {
+    flex-shrink: 0;
 }
 
 
@@ -420,14 +422,7 @@ label[for="newsletter"] {
         text-align: center;
     }
 
-    label[for="newsletter"] {
-        display: inline-block;
-        margin-top: 0.3rem;
-    }
 }
-
-
-
 
 
 

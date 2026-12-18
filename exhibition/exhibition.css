@@ -237,6 +237,70 @@ body {
     font-family: "lexend zetta";
 }
 
+/* Exhibition Navigation */
+
+.exhibition-navigation {
+    margin: 0 auto 40px;
+}
+
+.exhibition-navigation-heading {
+    font-family: "Lexend", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 20px;
+    font-weight: lighter;
+    letter-spacing: 2px;
+}
+
+.exhibition-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.exhibition-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background-color: var(--navy);
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: "Lexend", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.exhibition-links i {
+    color: var(--orange-dark);
+    font-size: 1.5rem;
+}
+
+.exhibition-links a:hover {
+    background-color: var(--navy-light);
+    color: var(--orange-dark);
+}
+
+.exhibition-links a:focus-visible {
+    outline: 3px solid var(--orange-dark);
+    outline-offset: 3px;
+}
+
+.exhibition[id] {
+    scroll-margin-top: 30px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
 /* SECTION TITLES  */
 
 .exhibition {
@@ -513,6 +577,15 @@ body {
     .imagegallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+
+   .exhibition-links {
+        flex-wrap: wrap;
+    }
+
+    .exhibition-links a {
+        flex: 1 1 220px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -538,6 +611,27 @@ body {
         width: 100%;
         margin-left: 0;
     }
+
+    .exhibition-navigation-heading {
+        font-size: 1rem;
+    }
+
+    .exhibition-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .exhibition-links a {
+        flex: none;
+        justify-content: flex-start;
+        padding: 14px 20px;
+    }
+
+    .exhibition-links i {
+        width: 28px;
+        text-align: center;
+    }
+
 }
 
 @media (max-width: 900px) {

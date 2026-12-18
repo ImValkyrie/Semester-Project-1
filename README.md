@@ -33,8 +33,14 @@ The project is being revisited as part of our individual portfolios.
 
 These changes were made to improve accessibility and make the contact form easier to use.
 
+### Kristine
 
+- Added quick navigation links to all five exhibitions. 
+- Implemented internal anchor links and smooth scrolling.
+- Added descriptive icons and accessible keyboard focus styling.
+- Implemented responsive styling for desktop, tablet and mobile device.
 
+These changes were made to improve the navigation on the exhibitions page to make it easier for visitors to find and explore specific exhibitions.
 
 
 ## Getting started
